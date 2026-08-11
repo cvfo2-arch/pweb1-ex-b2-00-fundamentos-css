@@ -23,7 +23,7 @@
 
 body {
  background-color:azure /* TODO: background-color */
- 
+
 }
 
 #topo {
@@ -39,7 +39,7 @@ h1 {
 }
 
 .cartao {
-  /* TODO: padding, border e margin */
+ padding:23%; border:13cap; margin:7% /* TODO: padding, border e margin */
 }
 
 .btn {
